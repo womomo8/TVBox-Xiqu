@@ -11,7 +11,7 @@
       "filterable": 1,
       "changeable": 0,
       "ext": {
-        "json": "https://raw.githubusercontent.com/womomo8/IPTV-Auto/main/bili-xiqu.json",
+        "json": "https://womomo8.github.io/TVBox-Xiqu/bili-xiqu.json",
         "type": "戏曲",
         "cookie": ""
       }
